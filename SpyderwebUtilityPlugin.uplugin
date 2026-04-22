@@ -1,0 +1,23 @@
+﻿{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "SpyderwebUtilityPlugin",
+	"Description": "Main Utility library for use in various projects. Aimed at extending the existing functionality of Kismet and other main libraries without bloating the engine files and requiring recompilation of core engine components.",
+	"Category": "Other",
+	"CreatedBy": "Spyderweb Studios - Paul Brown",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": true,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "SpyderwebUtilityPlugin",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}
