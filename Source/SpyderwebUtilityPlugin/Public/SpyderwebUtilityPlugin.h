@@ -1,4 +1,4 @@
-﻿// Copyright Epic Games, Inc. All Rights Reserved.
+﻿// Copyright Spyderweb Studios Ltd, 2026. All Rights Reserved.
 
 #pragma once
 
@@ -12,3 +12,5 @@ public:
 	virtual void StartupModule() override;
 	virtual void ShutdownModule() override;
 };
+
+DECLARE_LOG_CATEGORY_EXTERN(LogSpyderwebUtility, Verbose, All);

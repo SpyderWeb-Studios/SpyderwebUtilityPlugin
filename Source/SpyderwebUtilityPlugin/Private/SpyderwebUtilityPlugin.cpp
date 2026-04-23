@@ -18,3 +18,5 @@ void FSpyderwebUtilityPluginModule::ShutdownModule()
 #undef LOCTEXT_NAMESPACE
 	
 IMPLEMENT_MODULE(FSpyderwebUtilityPluginModule, SpyderwebUtilityPlugin)
+
+DEFINE_LOG_CATEGORY(LogSpyderwebUtility);
